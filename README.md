@@ -16,6 +16,14 @@ Code for the Kaggle competition [Predicting Soil Grain Size Distributions from I
 
 `reproduce_final.sh` rebuilds the final submission from raw data (GPU needed for training/SAM stages).
 
+## Languages & tools
+
+- **Languages:** Python 3.14 (managed with [uv](https://docs.astral.sh/uv/)), Jupyter Notebook (EDA, reference notebooks), Shell (`reproduce_final.sh`, `run_v1.sh`)
+- **Deep learning:** PyTorch, torchvision, timm (ConvNeXt-T, DINOv2 features), Hugging Face Transformers (SAM ViT-L mask-generation pipeline), Accelerate
+- **Computer vision / image processing:** OpenCV, scikit-image, Pillow
+- **Data / ML:** NumPy, pandas, SciPy, scikit-learn, PyArrow, Matplotlib
+- **APIs:** Kaggle API
+
 ## Layout
 
 | Path | Contents |
