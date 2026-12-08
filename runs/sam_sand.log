@@ -1,0 +1,57 @@
+W1109 10:51:32.038000 17968 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/482 [00:00<?, ?it/s]Loading weights:  21%|██        | 102/482 [00:00<00:00, 968.51it/s]Loading weights:  41%|████▏     | 199/482 [00:00<00:01, 226.18it/s]Loading weights:  51%|█████▏    | 248/482 [00:01<00:01, 217.71it/s]Loading weights:  59%|█████▉    | 284/482 [00:01<00:00, 198.66it/s]Loading weights:  65%|██████▍   | 312/482 [00:01<00:00, 176.07it/s]Loading weights: 100%|██████████| 482/482 [00:01<00:00, 317.99it/s]
+test HPC_Airbus BS10-4bis7 18s
+test HPC_Airbus BS10-4bis7 34s
+test HPC_Airbus BS12-5bis8 48s
+test HPC_Airbus BS12-5bis8 61s
+test HPC_Airbus BS12-5bis8 73s
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+test HPC_Airbus BS6-3 87s
+test HPC_Airbus BS6-3 101s
+test HPC_Airbus BS6-3 116s
+test HPC_Kleinkummerfeld 18-3 132s
+test HPC_Kleinkummerfeld 18-3 148s
+test HPC_Kleinkummerfeld 18-3 164s
+test HPC_Kleinkummerfeld 2-2 184s
+test HPC_Kleinkummerfeld 2-2 203s
+test HPC_Kleinkummerfeld 2-2 222s
+test HPC_Kleinkummerfeld 2-3 241s
+test HPC_Kleinkummerfeld 2-3 262s
+test HPC_Kleinkummerfeld 2-3 282s
+test HPC_Kleinkummerfeld 9-4 298s
+test HPC_Kleinkummerfeld 9-4 314s
+test HPC_Kleinkummerfeld 9-4 332s
+test HPC_Airbus BS10-4bis7 349s
+dg CN_I_01 364s
+dg CN_I_03 378s
+dg CN_I_05 392s
+dg CN_I_07 411s
+dg CN_I_09 429s
+dg CN_I_11 448s
+dg CN_I_13 464s
+dg CN_I_15 482s
+dg CN_I_17 494s
+dg CN_I_19 504s
+dg CN_I_21 515s
+dg CN_V_02 531s
+                                  sam_0.2  sam_0.63  sam_2  coverage  true_0p2  true_0p63  true_0p063
+src     group                                                                                        
+dg_fine CN_I_01                      10.2      11.1   34.6      89.8       5.4       21.3         0.5
+        CN_I_03                      13.7      14.3   37.3      86.3      16.6       36.1         0.6
+        CN_I_05                      37.8      43.3   67.8      62.2      27.8       50.9         0.7
+        CN_I_07                      30.4      37.8   90.3      69.6      39.0       65.7         0.8
+        CN_I_09                      66.9      78.6   94.5      33.1      50.3       80.5         0.8
+        CN_I_11                      56.3      67.3  100.0      43.7      61.5       95.3         0.9
+        CN_I_13                      77.6      86.4  100.0      22.4      68.2       96.1        15.3
+        CN_I_15                      66.8      79.5  100.0      33.2      75.0       96.9        29.7
+        CN_I_17                      98.3      99.6  100.0       1.7      81.7       97.7        44.2
+        CN_I_19                      99.3     100.0  100.0       0.7      88.5       98.5        58.6
+        CN_I_21                      99.2      99.8  100.0       0.9      95.2       99.3        73.0
+        CN_V_02                      11.9      12.6   43.1      88.1       0.0       10.1         0.0
+test    HPC_Airbus BS10-4bis7        70.5      79.0   98.4      29.5       NaN        NaN         NaN
+        HPC_Airbus BS12-5bis8        84.3      88.4   97.7      15.7       NaN        NaN         NaN
+        HPC_Airbus BS6-3             82.1      87.2   99.2      17.9       NaN        NaN         NaN
+        HPC_Kleinkummerfeld 18-3     76.2      82.2   99.2      23.8       NaN        NaN         NaN
+        HPC_Kleinkummerfeld 2-2      46.1      56.8   98.2      53.9       NaN        NaN         NaN
+        HPC_Kleinkummerfeld 2-3      34.1      40.7   98.9      65.9       NaN        NaN         NaN
+        HPC_Kleinkummerfeld 9-4      63.1      69.0   96.1      36.9       NaN        NaN         NaN

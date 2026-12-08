@@ -1,0 +1,166 @@
+W1108 22:56:02.412000 27028 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/482 [00:00<?, ?it/s]Loading weights:  20%|██        | 98/482 [00:00<00:00, 910.39it/s]Loading weights:  39%|███▉      | 190/482 [00:00<00:00, 430.47it/s]Loading weights:  51%|█████     | 246/482 [00:00<00:00, 321.72it/s]Loading weights:  59%|█████▉    | 286/482 [00:00<00:00, 306.21it/s]Loading weights: 100%|██████████| 482/482 [00:00<00:00, 584.24it/s]
+1/162 comp:H374 masks 485 kept 411 7s
+2/162 comp:H374 masks 532 kept 450 13s
+3/162 comp:H374 masks 544 kept 466 20s
+4/162 comp:F827 masks 57 kept 53 24s
+5/162 comp:F827 masks 32 kept 31 29s
+6/162 comp:F827 masks 72 kept 66 38s
+7/162 comp:F827 masks 106 kept 98 46s
+8/162 comp:F827 masks 136 kept 125 55s
+9/162 comp:G190 masks 50 kept 42 60s
+10/162 comp:G190 masks 55 kept 42 67s
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+11/162 comp:G190 masks 87 kept 74 78s
+12/162 comp:G190 masks 87 kept 73 88s
+13/162 comp:G190 masks 68 kept 55 99s
+14/162 comp:H030 masks 275 kept 255 104s
+15/162 comp:H030 masks 161 kept 156 109s
+16/162 comp:H030 masks 145 kept 138 115s
+17/162 comp:H030 masks 156 kept 146 119s
+18/162 comp:H030 masks 191 kept 184 129s
+19/162 comp:H030 masks 233 kept 220 138s
+20/162 comp:H030 masks 203 kept 190 147s
+21/162 comp:H037 masks 189 kept 180 152s
+22/162 comp:H037 masks 174 kept 170 156s
+23/162 comp:H037 masks 220 kept 209 161s
+24/162 comp:H037 masks 257 kept 245 171s
+25/162 comp:H037 masks 310 kept 291 180s
+26/162 comp:H037 masks 302 kept 279 189s
+27/162 comp:H038 masks 253 kept 235 194s
+28/162 comp:H038 masks 231 kept 219 199s
+29/162 comp:H038 masks 220 kept 208 203s
+30/162 comp:H038 masks 353 kept 331 213s
+31/162 comp:H038 masks 314 kept 296 222s
+32/162 comp:H038 masks 329 kept 309 232s
+33/162 comp:H038 masks 157 kept 144 241s
+34/162 comp:H038 masks 194 kept 178 250s
+35/162 comp:H126 masks 208 kept 198 254s
+36/162 comp:H126 masks 240 kept 224 259s
+37/162 comp:H126 masks 188 kept 176 264s
+38/162 comp:H126 masks 336 kept 310 273s
+39/162 comp:H181 masks 531 kept 443 278s
+40/162 comp:H181 masks 487 kept 428 284s
+41/162 comp:H181 masks 495 kept 426 290s
+42/162 comp:H181 masks 526 kept 450 296s
+43/162 comp:H181 masks 639 kept 553 304s
+44/162 comp:H181 masks 719 kept 608 313s
+45/162 comp:H183 masks 529 kept 431 319s
+46/162 comp:H183 masks 539 kept 452 325s
+47/162 comp:H183 masks 537 kept 460 331s
+48/162 comp:H183 masks 527 kept 440 337s
+49/162 comp:H183 masks 676 kept 586 345s
+50/162 comp:H183 masks 666 kept 582 354s
+51/162 comp:H183 masks 762 kept 639 363s
+52/162 comp:H366 masks 491 kept 416 368s
+53/162 comp:H366 masks 487 kept 411 374s
+54/162 comp:H366 masks 499 kept 439 380s
+55/162 comp:H366 masks 479 kept 394 386s
+56/162 comp:H367 masks 506 kept 449 391s
+57/162 comp:H367 masks 584 kept 499 397s
+58/162 comp:H367 masks 495 kept 434 402s
+59/162 comp:H367 masks 672 kept 562 411s
+60/162 comp:H368 masks 534 kept 463 417s
+61/162 comp:H368 masks 546 kept 467 423s
+62/162 comp:H368 masks 585 kept 483 429s
+63/162 comp:H368 masks 572 kept 485 435s
+64/162 comp:H368 masks 740 kept 631 444s
+65/162 comp:H371 masks 486 kept 428 450s
+66/162 comp:H371 masks 567 kept 461 456s
+67/162 comp:H371 masks 566 kept 456 462s
+68/162 comp:H371 masks 616 kept 533 470s
+69/162 comp:H371 masks 728 kept 611 479s
+70/162 comp:H371 masks 706 kept 574 487s
+71/162 comp:H371 masks 675 kept 552 496s
+72/162 comp:H372 masks 533 kept 395 502s
+73/162 comp:H372 masks 531 kept 443 508s
+74/162 comp:H372 masks 527 kept 415 514s
+75/162 comp:H372 masks 543 kept 421 520s
+76/162 comp:H372 masks 706 kept 588 530s
+77/162 comp:H372 masks 714 kept 586 539s
+78/162 comp:H405 masks 242 kept 228 543s
+79/162 comp:H405 masks 254 kept 237 548s
+80/162 comp:H405 masks 249 kept 237 553s
+81/162 comp:H405 masks 396 kept 366 562s
+82/162 comp:H405 masks 363 kept 344 571s
+83/162 comp:H405 masks 352 kept 322 580s
+84/162 comp:H493 masks 15 kept 14 588s
+85/162 comp:H493 masks 6 kept 5 596s
+86/162 comp:H493 masks 8 kept 7 605s
+87/162 comp:H493 masks 10 kept 9 614s
+88/162 comp:H493 masks 9 kept 7 626s
+89/162 comp:H516 masks 459 kept 426 631s
+90/162 comp:H516 masks 460 kept 429 636s
+91/162 comp:H516 masks 490 kept 453 642s
+92/162 comp:H516 masks 632 kept 575 652s
+93/162 comp:H549 masks 233 kept 216 657s
+94/162 comp:H549 masks 182 kept 176 661s
+95/162 comp:H549 masks 219 kept 213 666s
+96/162 comp:H549 masks 287 kept 269 675s
+97/162 comp:H549 masks 422 kept 397 684s
+98/162 comp:H615 masks 575 kept 468 690s
+99/162 comp:H615 masks 593 kept 477 697s
+100/162 comp:H615 masks 773 kept 659 706s
+101/162 comp:H615 masks 760 kept 630 716s
+102/162 comp:H615 masks 738 kept 609 725s
+103/162 comp:H616 masks 262 kept 250 730s
+104/162 comp:H616 masks 213 kept 203 736s
+105/162 comp:H616 masks 300 kept 294 741s
+106/162 comp:H616 masks 370 kept 350 750s
+107/162 comp:H616 masks 293 kept 275 759s
+108/162 comp:H617 masks 245 kept 228 764s
+109/162 comp:H617 masks 159 kept 154 768s
+110/162 comp:H617 masks 134 kept 127 772s
+111/162 comp:H617 masks 310 kept 287 782s
+112/162 comp:H617 masks 274 kept 259 790s
+113/162 comp:H617 masks 261 kept 242 799s
+114/162 comp:H666 masks 131 kept 127 803s
+115/162 comp:H666 masks 129 kept 124 809s
+116/162 comp:H666 masks 100 kept 95 814s
+117/162 comp:H666 masks 174 kept 160 823s
+118/162 comp:H668 masks 189 kept 183 827s
+119/162 comp:H668 masks 204 kept 195 831s
+120/162 comp:H668 masks 195 kept 186 835s
+121/162 comp:H668 masks 324 kept 304 844s
+122/162 comp:H668 masks 356 kept 331 852s
+123/162 comp:H668 masks 327 kept 307 860s
+124/162 comp:H668 masks 299 kept 284 869s
+125/162 comp:H637 masks 657 kept 585 878s
+126/162 comp:H637 masks 624 kept 556 885s
+127/162 comp:H637 masks 685 kept 593 894s
+128/162 test:HPC_Audorfring masks 501 kept 453 900s
+129/162 test:HPC_Audorfring masks 471 kept 412 906s
+130/162 test:HPC_Audorfring masks 485 kept 417 912s
+131/162 test:HPC_Audorfring masks 479 kept 439 918s
+132/162 test:HPC_Audorfring masks 465 kept 408 924s
+133/162 test:HPC_Muenster_BS6_9_0-10m masks 322 kept 196 931s
+134/162 test:HPC_Muenster_BS6_9_0-10m masks 310 kept 198 937s
+135/162 test:HPC_Muenster_BS6_9_0-10m masks 244 kept 162 943s
+136/162 test:HPC_Muenster_BS6_9_0-10m masks 264 kept 150 950s
+137/162 test:HPC_Muenster_BS6_9_0-10m masks 233 kept 139 957s
+138/162 test:HPC_Testfeld Lidl WHV masks 438 kept 310 963s
+139/162 test:HPC_Testfeld Lidl WHV masks 467 kept 369 970s
+140/162 test:HPC_Testfeld Lidl WHV masks 513 kept 386 976s
+141/162 test:HPC_Testfeld Lidl WHV masks 416 kept 273 983s
+142/162 test:HPC_Airbus BS10-4bis7 masks 120 kept 104 990s
+143/162 test:HPC_Airbus BS10-4bis7 masks 132 kept 116 997s
+144/162 test:HPC_Airbus BS10-4bis7 masks 137 kept 113 1005s
+145/162 test:HPC_Airbus BS12-5bis8 masks 176 kept 154 1011s
+146/162 test:HPC_Airbus BS12-5bis8 masks 135 kept 120 1018s
+147/162 test:HPC_Airbus BS12-5bis8 masks 136 kept 115 1024s
+148/162 test:HPC_Airbus BS6-3 masks 102 kept 90 1035s
+149/162 test:HPC_Airbus BS6-3 masks 96 kept 84 1045s
+150/162 test:HPC_Airbus BS6-3 masks 81 kept 72 1055s
+151/162 test:HPC_Kleinkummerfeld 18-3 masks 90 kept 83 1061s
+152/162 test:HPC_Kleinkummerfeld 18-3 masks 60 kept 56 1068s
+153/162 test:HPC_Kleinkummerfeld 18-3 masks 87 kept 82 1074s
+154/162 test:HPC_Kleinkummerfeld 2-2 masks 113 kept 106 1080s
+155/162 test:HPC_Kleinkummerfeld 2-2 masks 132 kept 122 1086s
+156/162 test:HPC_Kleinkummerfeld 2-2 masks 123 kept 104 1092s
+157/162 test:HPC_Kleinkummerfeld 2-3 masks 74 kept 70 1097s
+158/162 test:HPC_Kleinkummerfeld 2-3 masks 65 kept 58 1103s
+159/162 test:HPC_Kleinkummerfeld 2-3 masks 57 kept 49 1108s
+160/162 test:HPC_Kleinkummerfeld 9-4 masks 124 kept 110 1114s
+161/162 test:HPC_Kleinkummerfeld 9-4 masks 117 kept 108 1121s
+162/162 test:HPC_Kleinkummerfeld 9-4 masks 93 kept 87 1126s
+done 47358 masks over 162 images

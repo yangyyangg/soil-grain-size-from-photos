@@ -1,0 +1,11 @@
+indexed 1751 images in 23s
+full fit
+  step     0 loss   75.37     22s
+  step   250 loss    9.84     68s
+  step   500 loss    8.05    112s
+  step   750 loss    7.15    155s
+  step  1000 loss    6.57    198s
+  step  1250 loss    6.30    241s
+  step  1500 loss    5.75    285s
+  step  1750 loss    5.53    328s
+  step  1999 loss    5.56    372s

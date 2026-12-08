@@ -1,0 +1,121 @@
+[{"stream_name":"stderr","time":7.394642799,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.394720699,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.394727479,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.394731549,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.036761007,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.036800747,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.036805536,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.036809356,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.712850644,"data":"/kaggle/input/competitions/soil-grain-size-from-photos/Training-All_Photos_updated/Training-All_Photos_updated \n"}
+,{"stream_name":"stdout","time":12.712915534,"data":" /kaggle/input/competitions/soil-grain-size-from-photos/Test_All_Photos/Test_All_Photos \n"}
+,{"stream_name":"stdout","time":12.712925404,"data":" jobs: 4\n"}
+,{"stream_name":"stdout","time":12.712929004,"data":"baseline (uniform): 102.0\n"}
+,{"stream_name":"stdout","time":12.712931864,"data":"baseline (mean curve, LOO): 89.9\n"}
+,{"stream_name":"stdout","time":12.712934484,"data":"PCA variance explained: [0.914 0.062 0.014]\n"}
+,{"stream_name":"stdout","time":22.257377665,"data":"split  camera                 \n"}
+,{"stream_name":"stdout","time":22.257425385,"data":"test   iPhone14                   14\n"}
+,{"stream_name":"stdout","time":22.257430475,"data":"       iPhone16                   20\n"}
+,{"stream_name":"stdout","time":22.257433865,"data":"       iPhone_16                   1\n"}
+,{"stream_name":"stdout","time":22.257436865,"data":"train  Motorola_Edge              69\n"}
+,{"stream_name":"stdout","time":22.257439575,"data":"       Motorola_Edge_60_fusion     3\n"}
+,{"stream_name":"stdout","time":22.257442545,"data":"       Samsung_A52                55\n"}
+,{"stream_name":"stdout","time":22.257445405,"data":"dtype: int64\n"}
+,{"stream_name":"stdout","time":364.551366648,"data":"(874, 111) 104 features; 5.7 min\n"}
+,{"stream_name":"stdout","time":365.28249592,"data":"LOSO EMD: mean 37.9, median 31.6\n"}
+,{"stream_name":"stdout","time":365.28256674,"data":"H372      5.0\n"}
+,{"stream_name":"stdout","time":365.2825724,"data":"H615      6.0\n"}
+,{"stream_name":"stdout","time":365.28257663,"data":"G190      8.0\n"}
+,{"stream_name":"stdout","time":365.28258048,"data":"H371      9.0\n"}
+,{"stream_name":"stdout","time":365.28258451,"data":"H181     13.0\n"}
+,{"stream_name":"stdout","time":365.28258874,"data":"H183     13.0\n"}
+,{"stream_name":"stdout","time":365.28259271,"data":"H493     19.0\n"}
+,{"stream_name":"stdout","time":365.28259647,"data":"H367     21.0\n"}
+,{"stream_name":"stdout","time":365.28260031,"data":"H617     22.0\n"}
+,{"stream_name":"stdout","time":365.28260423,"data":"H366     23.0\n"}
+,{"stream_name":"stdout","time":365.28260806,"data":"H030     25.0\n"}
+,{"stream_name":"stdout","time":365.28261187,"data":"H368     28.0\n"}
+,{"stream_name":"stdout","time":365.28261562,"data":"H516     35.0\n"}
+,{"stream_name":"stdout","time":365.282619441,"data":"H666     37.0\n"}
+,{"stream_name":"stdout","time":365.282657281,"data":"H549     39.0\n"}
+,{"stream_name":"stdout","time":365.28266037,"data":"H637     41.0\n"}
+,{"stream_name":"stdout","time":365.28266291,"data":"H668     42.0\n"}
+,{"stream_name":"stdout","time":365.282665401,"data":"F827     43.0\n"}
+,{"stream_name":"stdout","time":365.28266793,"data":"H616     65.0\n"}
+,{"stream_name":"stdout","time":365.282670381,"data":"H126     66.0\n"}
+,{"stream_name":"stdout","time":365.282672861,"data":"H405     72.0\n"}
+,{"stream_name":"stdout","time":365.28275377,"data":"H037     79.0\n"}
+,{"stream_name":"stdout","time":365.28278091,"data":"H374     86.0\n"}
+,{"stream_name":"stdout","time":365.28279513,"data":"H038    114.0\n"}
+,{"stream_name":"stdout","time":365.28281203,"data":"\n"}
+,{"stream_name":"stdout","time":365.28282386,"data":"Fine-grained training samples (\u003e 90 % \u003c 2 mm):\n"}
+,{"stream_name":"stdout","time":365.2828368,"data":"      true \u003c2 mm  true \u003c0.063 mm  LOSO pred \u003c0.063 mm\n"}
+,{"stream_name":"stdout","time":365.28285001,"data":"H616        98.0             3.0                 51.0\n"}
+,{"stream_name":"stdout","time":365.28286363,"data":"H617        95.0            35.0                 50.0\n"}
+,{"stream_name":"stdout","time":365.284006501,"data":"H030        98.0            37.0                 53.0\n"}
+,{"stream_name":"stdout","time":365.28402803,"data":"H666       100.0            47.0                 43.0\n"}
+,{"stream_name":"stdout","time":365.28403123,"data":"G190        91.0            50.0                 52.0\n"}
+,{"stream_name":"stdout","time":365.284034401,"data":"H493        99.0            52.0                 66.0\n"}
+,{"stream_name":"stdout","time":365.284036981,"data":"H126        95.0            68.0                 28.0\n"}
+,{"stream_name":"stdout","time":365.28403953,"data":"H549       100.0            70.0                 45.0\n"}
+,{"stream_name":"stdout","time":365.28404213,"data":"H668        97.0            74.0                 39.0\n"}
+,{"stream_name":"stdout","time":365.28404471,"data":"H405        98.0            76.0                 37.0\n"}
+,{"stream_name":"stdout","time":365.28404749,"data":"F827       100.0            90.0                 57.0\n"}
+,{"stream_name":"stdout","time":365.887268849,"data":"sites: [['F827'], ['G190'], ['H030', 'H037', 'H038'], ['H126'], ['H181', 'H183'], ['H366', 'H367', 'H368', 'H371', 'H372', 'H374'], ['H405'], ['H493'], ['H516'], ['H549'], ['H615', 'H616', 'H617'], ['H637'], ['H666', 'H668']]\n"}
+,{"stream_name":"stdout","time":365.887324009,"data":"site-grouped CV (13 sites): mean EMD 40.7   |   leave-one-sample-out: 37.9\n"}
+,{"stream_name":"stdout","time":366.107562043,"data":"                          scale_centroid  train_max  anchor_weight\n"}
+,{"stream_name":"stdout","time":366.107604363,"data":"sample_id                                                         \n"}
+,{"stream_name":"stdout","time":366.107609374,"data":"HPC_Airbus BS10-4bis7               0.04       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107612703,"data":"HPC_Airbus BS12-5bis8               0.20       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107615614,"data":"HPC_Airbus BS6-3                    0.01       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107618894,"data":"HPC_Audorfring                      0.30       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107622234,"data":"HPC_Kleinkummerfeld 18-3           -0.00       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107625403,"data":"HPC_Kleinkummerfeld 2-2            -0.30       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107628773,"data":"HPC_Kleinkummerfeld 2-3            -0.17       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107650583,"data":"HPC_Kleinkummerfeld 9-4             0.08       0.96            0.0\n"}
+,{"stream_name":"stdout","time":366.107654383,"data":"HPC_Muenster_BS6_9_0-10m            1.53       0.96            1.0\n"}
+,{"stream_name":"stdout","time":366.107657533,"data":"HPC_Testfeld Lidl WHV               0.90       0.96            0.0\n"}
+,{"stream_name":"stdout","time":2802.752946968,"data":"40.6 min\n"}
+,{"stream_name":"stdout","time":2802.753109648,"data":"                          st_0.63  st_2.0  st_6.3  st_20.0  matrix\n"}
+,{"stream_name":"stdout","time":2802.753117178,"data":"sample_id                                                         \n"}
+,{"stream_name":"stdout","time":2802.753122528,"data":"HPC_Airbus BS10-4bis7        40.7    99.5   100.0    100.0     0.0\n"}
+,{"stream_name":"stdout","time":2802.753127428,"data":"HPC_Airbus BS12-5bis8        44.5    99.1   100.0    100.0     0.0\n"}
+,{"stream_name":"stdout","time":2802.753132508,"data":"HPC_Airbus BS6-3             44.4    98.8    99.0    100.0     0.0\n"}
+,{"stream_name":"stdout","time":2802.753137348,"data":"HPC_Audorfring               22.0    62.2    82.1     99.3     0.0\n"}
+,{"stream_name":"stdout","time":2802.753141968,"data":"HPC_Kleinkummerfeld 18-3     39.3    99.5   100.0    100.0     0.0\n"}
+,{"stream_name":"stdout","time":2802.753146128,"data":"HPC_Kleinkummerfeld 2-2      41.6    96.6    99.5    100.0     0.0\n"}
+,{"stream_name":"stdout","time":2802.753162618,"data":"HPC_Kleinkummerfeld 2-3      32.0    98.5   100.0    100.0     0.0\n"}
+,{"stream_name":"stdout","time":2802.753166918,"data":"HPC_Kleinkummerfeld 9-4      38.4    98.3    99.6    100.0     0.1\n"}
+,{"stream_name":"stdout","time":2802.753171488,"data":"HPC_Muenster_BS6_9_0-10m     23.4    52.4    63.0     97.3     0.2\n"}
+,{"stream_name":"stdout","time":2802.753175898,"data":"HPC_Testfeld Lidl WHV        13.9    38.8    58.8     99.2     0.1\n"}
+,{"stream_name":"stdout","time":2802.774809487,"data":"sand-like: ['HPC_Airbus BS10-4bis7', 'HPC_Airbus BS12-5bis8', 'HPC_Airbus BS6-3', 'HPC_Kleinkummerfeld 18-3', 'HPC_Kleinkummerfeld 2-2', 'HPC_Kleinkummerfeld 2-3', 'HPC_Kleinkummerfeld 9-4'] \n"}
+,{"stream_name":"stdout","time":2802.774854807,"data":"gravel-like: ['HPC_Audorfring', 'HPC_Testfeld Lidl WHV']\n"}
+,{"stream_name":"stdout","time":3528.813086352,"data":"12.1 min\n"}
+,{"stream_name":"stdout","time":3528.813139392,"data":"                          stereo@14ppm \u003c0.63  extrapolated \u003c0.63  extrapolated \u003c2\n"}
+,{"stream_name":"stdout","time":3528.813146982,"data":"HPC_Airbus BS10-4bis7                   41.0                54.0            100.0\n"}
+,{"stream_name":"stdout","time":3528.813151792,"data":"HPC_Airbus BS12-5bis8                   45.0                63.0            100.0\n"}
+,{"stream_name":"stdout","time":3528.813156452,"data":"HPC_Airbus BS6-3                        44.0                65.0            100.0\n"}
+,{"stream_name":"stdout","time":3528.813160762,"data":"HPC_Kleinkummerfeld 18-3                39.0                49.0            100.0\n"}
+,{"stream_name":"stdout","time":3528.813165612,"data":"HPC_Kleinkummerfeld 2-2                 42.0                50.0             99.0\n"}
+,{"stream_name":"stdout","time":3528.813170062,"data":"HPC_Kleinkummerfeld 2-3                 32.0                43.0             97.0\n"}
+,{"stream_name":"stdout","time":3528.813174911,"data":"HPC_Kleinkummerfeld 9-4                 38.0                49.0             99.0\n"}
+,{"stream_name":"stdout","time":3528.872419493,"data":"                          0.002  0.0063  0.02  0.063  0.2  0.63   2  6.3  20  63  200\n"}
+,{"stream_name":"stdout","time":3528.872484413,"data":"sample_id                                                                            \n"}
+,{"stream_name":"stdout","time":3528.872489433,"data":"HPC_Airbus BS6-3              0       0     1      5   41    76  94   94  98  99  100\n"}
+,{"stream_name":"stdout","time":3528.872492813,"data":"HPC_Audorfring                1       2     3     12   39    69  81   87  99  99  100\n"}
+,{"stream_name":"stdout","time":3528.872496043,"data":"HPC_Muenster_BS6_9_0-10m      1       1     2      4    7    10  15   22  38  85  100\n"}
+,{"stream_name":"stdout","time":3528.872498933,"data":"HPC_Airbus BS10-4bis7         0       0     1      5   39    72  96   96  98  99  100\n"}
+,{"stream_name":"stdout","time":3528.872502023,"data":"HPC_Airbus BS12-5bis8         0       1     1      5   39    72  92   92  96  99  100\n"}
+,{"stream_name":"stdout","time":3528.872505573,"data":"HPC_Kleinkummerfeld 2-2       0       0     1      5   40    74  99   99  99  99  100\n"}
+,{"stream_name":"stdout","time":3528.872508753,"data":"HPC_Kleinkummerfeld 2-3       0       0     1      5   38    70  97   98  99  99  100\n"}
+,{"stream_name":"stdout","time":3528.872512023,"data":"HPC_Kleinkummerfeld 9-4       0       1     1      5   36    66  94   94  98  99  100\n"}
+,{"stream_name":"stdout","time":3528.872524343,"data":"HPC_Kleinkummerfeld 18-3      0       1     1      5   34    63  92   92  98  99  100\n"}
+,{"stream_name":"stdout","time":3528.872527583,"data":"HPC_Testfeld Lidl WHV         1       1     2      5   10    20  33   57  94  99  100\n"}
+,{"stream_name":"stderr","time":3532.48923927,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3532.48930139,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3532.705706755,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3532.705758356,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3533.6183254,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3533.692758442,"data":"[NbConvertApp] Writing 57434 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3536.370319903,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3536.98810103,"data":"[NbConvertApp] Writing 488601 bytes to __results__.html\n"}
+]

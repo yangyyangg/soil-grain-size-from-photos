@@ -1,0 +1,97 @@
+indexed 4166 images in 50s
+fold 0: train 3228 imgs / 321 groups
+  step     0 loss   87.05     24s
+  step   250 loss   31.21     63s
+  step   500 loss   25.87     97s
+  step   750 loss   22.27    131s
+  step  1000 loss   20.16    164s
+  step  1250 loss   19.20    197s
+  step  1500 loss   17.06    230s
+  step  1750 loss   16.02    264s
+  step  2000 loss   14.92    297s
+  step  2250 loss   13.73    330s
+  step  2500 loss   12.26    362s
+  step  2750 loss   12.31    395s
+  step  2999 loss   12.32    428s
+fold 0 done 569s  comp: 22.41 (n=4)  dg_coarse: 8.34 (n=8)  dg_fine: 3.02 (n=7)  pg: 21.33 (n=62)
+fold 1: train 3608 imgs / 321 groups
+  step     0 loss   84.98      0s
+  step   250 loss   30.41     33s
+  step   500 loss   24.66     66s
+  step   750 loss   21.93     99s
+  step  1000 loss   19.79    132s
+  step  1250 loss   18.50    164s
+  step  1500 loss   17.03    197s
+  step  1750 loss   15.88    230s
+  step  2000 loss   14.80    262s
+  step  2250 loss   13.10    295s
+  step  2500 loss   12.42    327s
+  step  2750 loss   11.96    360s
+  step  2999 loss   11.69    392s
+fold 1 done 514s  comp: 38.05 (n=7)  dg_coarse: 5.05 (n=3)  dg_fine: 4.37 (n=4)  pg: 18.73 (n=67)
+fold 2: train 3413 imgs / 322 groups
+  step     0 loss   67.69      0s
+  step   250 loss   28.27     33s
+  step   500 loss   22.65     66s
+  step   750 loss   19.32     98s
+  step  1000 loss   17.65    131s
+  step  1250 loss   16.37    164s
+  step  1500 loss   15.14    196s
+  step  1750 loss   13.98    229s
+  step  2000 loss   12.31    261s
+  step  2250 loss   12.01    294s
+  step  2500 loss   10.59    326s
+  step  2750 loss   10.61    359s
+  step  2999 loss   10.13    391s
+fold 2 done 502s  comp: 53.65 (n=6)  dg_coarse: 9.86 (n=4)  dg_fine: 5.50 (n=7)  pg: 23.81 (n=63)
+fold 3: train 3432 imgs / 322 groups
+  step     0 loss   82.11      0s
+  step   250 loss   30.27     33s
+  step   500 loss   24.92     66s
+  step   750 loss   23.16     98s
+  step  1000 loss   20.91    131s
+  step  1250 loss   19.50    163s
+  step  1500 loss   17.91    196s
+  step  1750 loss   16.42    228s
+  step  2000 loss   14.94    261s
+  step  2250 loss   14.71    293s
+  step  2500 loss   12.77    326s
+  step  2750 loss   13.39    359s
+  step  2999 loss   13.17    391s
+fold 3 done 497s  comp: 41.07 (n=4)  dg_coarse: 12.38 (n=6)  dg_fine: 10.09 (n=5)  pg: 21.07 (n=65)
+fold 4: train 2843 imgs / 322 groups
+  step     0 loss   79.66      0s
+  step   250 loss   30.97     33s
+  step   500 loss   25.55     65s
+  step   750 loss   21.93     98s
+  step  1000 loss   20.20    130s
+  step  1250 loss   17.98    163s
+  step  1500 loss   17.06    196s
+  step  1750 loss   16.03    228s
+  step  2000 loss   13.70    261s
+  step  2250 loss   13.03    293s
+  step  2500 loss   11.80    326s
+  step  2750 loss   11.96    358s
+  step  2999 loss   11.26    390s
+fold 4 done 486s  comp: 56.03 (n=3)  dg_coarse: 7.90 (n=12)  dg_fine: 5.15 (n=11)  pg: 23.97 (n=54)
+
+OOF EMD by source:
+             mean  median  count
+source                         
+comp       42.10   31.59     24
+dg_coarse   8.80    6.89     33
+dg_fine     5.42    4.60     34
+pg         21.68   15.02    311
+test predictions (CV mean):
+                                0.002  0.0063  0.02      0.063        0.2       0.63          2        6.3          20     63    200
+group                                                                                                                              
+test:HPC_Airbus BS10-4bis7       1.7     3.2   7.8  28.100000  80.400002  98.000000  99.599998  99.800003  100.000000  100.0  100.0
+test:HPC_Airbus BS12-5bis8       1.6     3.0   6.2  19.299999  76.300003  97.500000  99.800003  99.900002  100.000000  100.0  100.0
+test:HPC_Airbus BS6-3            1.6     3.0   7.3  25.600000  79.699997  97.099998  99.400002  99.699997   99.900002  100.0  100.0
+test:HPC_Audorfring              1.2     3.1   8.2  19.900000  39.200001  54.900002  69.000000  81.400002   94.000000  100.0  100.0
+test:HPC_Kleinkummerfeld 18-3    1.5     2.6   5.7  17.600000  74.599998  97.000000  99.699997  99.900002  100.000000  100.0  100.0
+test:HPC_Kleinkummerfeld 2-2     1.0     1.8   4.2  11.200000  48.799999  84.000000  97.099998  99.000000   99.800003  100.0  100.0
+test:HPC_Kleinkummerfeld 2-3     0.5     0.9   2.1   5.800000  33.400002  79.800003  96.900002  99.099998   99.900002  100.0  100.0
+test:HPC_Kleinkummerfeld 9-4     1.0     1.8   4.2  13.800000  61.799999  92.000000  98.199997  99.300003   99.900002  100.0  100.0
+test:HPC_Muenster_BS6_9_0-10m    1.3     2.5   4.8   9.400000  15.300000  24.700001  36.799999  54.900002   80.400002  100.0  100.0
+test:HPC_Testfeld Lidl WHV       1.0     2.5   5.6  10.700000  16.200001  22.200001  32.099998  55.500000   91.300003  100.0  100.0

@@ -1,0 +1,16 @@
+{
+ "name": "v1_all",
+ "gsd": 4.5,
+ "sources": "comp,dg_fine,dg_coarse",
+ "src_weight": "comp:0.5,dg_fine:0.25,dg_coarse:0.25",
+ "arch": "convnext_tiny.fb_in22k_ft_in1k",
+ "crop": 176,
+ "bs": 32,
+ "steps": 2500,
+ "lr": 0.0001,
+ "color": "grayworld",
+ "folds": 5,
+ "only_fold": -1,
+ "full": false,
+ "seed": 0
+}

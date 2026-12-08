@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.kaggle-skill/
+# raw competition + external datasets and preprocessed arrays (see reproduce_final.sh for sources)
+data/
+# model checkpoints (>100 MB) are attached to the GitHub release "models-v1"
+*.pt

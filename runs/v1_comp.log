@@ -1,0 +1,84 @@
+indexed 162 images in 2s
+fold 0: train 99 imgs / 19 groups
+  step     0 loss  101.94     46s
+  step   250 loss   28.56     92s
+  step   500 loss   21.02    123s
+  step   750 loss   17.90    154s
+  step  1000 loss   14.97    184s
+  step  1250 loss   12.88    214s
+  step  1500 loss   10.88    244s
+  step  1750 loss    8.31    273s
+  step  2000 loss    7.03    303s
+  step  2250 loss    6.17    334s
+  step  2499 loss    5.51    364s
+fold 0 done 407s  comp: 50.21 (n=5)
+fold 1: train 104 imgs / 19 groups
+  step     0 loss  106.24      0s
+  step   250 loss   31.89     45s
+  step   500 loss   24.76     99s
+  step   750 loss   20.42    154s
+  step  1000 loss   16.50    208s
+  step  1250 loss   14.34    237s
+  step  1500 loss   12.18    265s
+  step  1750 loss    9.24    293s
+  step  2000 loss    7.87    321s
+  step  2250 loss    6.80    349s
+  step  2499 loss    6.30    377s
+fold 1 done 394s  comp: 42.27 (n=5)
+fold 2: train 97 imgs / 19 groups
+  step     0 loss  105.88      0s
+  step   250 loss   23.98     28s
+  step   500 loss   15.07     56s
+  step   750 loss   11.91     84s
+  step  1000 loss    9.60    112s
+  step  1250 loss    6.59    142s
+  step  1500 loss    5.08    170s
+  step  1750 loss    3.64    198s
+  step  2000 loss    2.62    226s
+  step  2250 loss    2.41    254s
+  step  2499 loss    2.33    282s
+fold 2 done 294s  comp: 53.16 (n=5)
+fold 3: train 100 imgs / 19 groups
+  step     0 loss  108.32      0s
+  step   250 loss   25.15     28s
+  step   500 loss   19.56     56s
+  step   750 loss   15.85     84s
+  step  1000 loss   13.34    112s
+  step  1250 loss   10.42    140s
+  step  1500 loss    9.12    169s
+  step  1750 loss    7.28    197s
+  step  2000 loss    5.54    225s
+  step  2250 loss    4.70    253s
+  step  2499 loss    4.72    281s
+fold 3 done 291s  comp: 38.04 (n=5)
+fold 4: train 108 imgs / 20 groups
+  step     0 loss  105.80      0s
+  step   250 loss   29.37     28s
+  step   500 loss   23.54     56s
+  step   750 loss   20.29     84s
+  step  1000 loss   17.48    112s
+  step  1250 loss   14.23    140s
+  step  1500 loss   11.60    168s
+  step  1750 loss   10.52    196s
+  step  2000 loss    8.62    224s
+  step  2250 loss    7.27    252s
+  step  2499 loss    7.47    280s
+fold 4 done 288s  comp: 41.44 (n=4)
+
+OOF EMD by source:
+          mean  median  count
+source                      
+comp    45.17   38.99     24
+test predictions (CV mean):
+                                0.002  0.0063  0.02      0.063        0.2       0.63          2        6.3         20          63    200
+group                                                                                                                                  
+test:HPC_Airbus BS10-4bis7       2.1     4.5  12.2  41.000000  73.900002  82.699997  86.400002  91.500000  95.699997   99.800003  100.0
+test:HPC_Airbus BS12-5bis8       3.5     6.4  16.4  45.299999  75.599998  84.099998  87.699997  92.400002  96.300003   99.900002  100.0
+test:HPC_Airbus BS6-3            1.9     4.4  11.1  33.500000  57.700001  67.199997  73.599998  82.400002  91.099998   99.599998  100.0
+test:HPC_Audorfring              1.2     2.9   8.4  22.500000  40.799999  51.900002  59.500000  73.900002  88.000000   99.300003  100.0
+test:HPC_Kleinkummerfeld 18-3    2.9     5.4  14.6  46.500000  80.000000  87.599998  90.800003  94.699997  97.699997   99.900002  100.0
+test:HPC_Kleinkummerfeld 2-2     2.7     4.9  13.1  41.799999  74.400002  82.400002  86.500000  92.099998  96.500000  100.000000  100.0
+test:HPC_Kleinkummerfeld 2-3     2.6     4.4  12.8  45.700001  81.699997  87.199997  90.800003  95.199997  98.400002  100.000000  100.0
+test:HPC_Kleinkummerfeld 9-4     2.4     4.6  12.5  40.799999  69.900002  77.000000  82.199997  89.000000  94.900002   99.900002  100.0
+test:HPC_Muenster_BS6_9_0-10m    1.4     2.9   6.1  12.600000  19.500000  26.700001  38.299999  58.799999  82.199997   99.500000  100.0
+test:HPC_Testfeld Lidl WHV       1.2     2.7   6.1  11.900000  18.299999  24.900000  35.900002  58.000000  82.400002   99.000000  100.0

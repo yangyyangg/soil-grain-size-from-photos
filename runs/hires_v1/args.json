@@ -1,0 +1,16 @@
+{
+ "name": "hires_v1",
+ "gsd": 13.9,
+ "sources": "dg_fine",
+ "src_weight": "dg_fine:1",
+ "arch": "convnext_tiny.fb_in22k_ft_in1k",
+ "crop": 224,
+ "bs": 32,
+ "steps": 2000,
+ "lr": 0.0001,
+ "color": "gray",
+ "folds": 4,
+ "only_fold": -1,
+ "full": true,
+ "seed": 0
+}

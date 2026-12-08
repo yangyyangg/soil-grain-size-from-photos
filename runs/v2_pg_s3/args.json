@@ -1,0 +1,16 @@
+{
+ "name": "v2_pg_s3",
+ "gsd": 4.5,
+ "sources": "comp,pg,dg_fine,dg_coarse",
+ "src_weight": "comp:0.35,pg:0.35,dg_fine:0.15,dg_coarse:0.15",
+ "arch": "convnext_tiny.fb_in22k_ft_in1k",
+ "crop": 176,
+ "bs": 32,
+ "steps": 3000,
+ "lr": 0.0001,
+ "color": "grayworld",
+ "folds": 5,
+ "only_fold": -1,
+ "full": false,
+ "seed": 3
+}
